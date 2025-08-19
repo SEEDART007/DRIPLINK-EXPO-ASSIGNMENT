@@ -28,6 +28,17 @@
     "plugins": [
       "expo-video",
       "expo-asset"
-    ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "5b2846fb-d2ab-427a-bca0-2f5955690825"
+      }
+    },
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/5b2846fb-d2ab-427a-bca0-2f5955690825"
+    }
   }
 }
